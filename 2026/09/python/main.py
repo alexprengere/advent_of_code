@@ -226,6 +226,8 @@ def force(board, unknowns):
     return board, unknowns
 
 
+# PART 1
+#
 # print()
 # show(board)
 evolve(board, unknowns)
@@ -234,6 +236,8 @@ evolve(board, unknowns)
 print(compute_cost(board))
 
 
+# PART 2
+#
 solution, remaining = force(board, unknowns)
 # show(solution)
 if not remaining and loop_length(solution, solution) == N_PIPES:
